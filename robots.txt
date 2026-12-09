@@ -1,5 +1,5 @@
 User-agent: *
-Disallow: /admin/
 Allow: /
+Disallow: /_src/
 
-Sitemap: https://ayzenntechnologies.com/sitemap.xml
+Sitemap: https://www.ayzenntechnologies.com/sitemap.xml

@@ -1,1 +1,18 @@
+# Secrets
 .env
+.env.*
+
+# Local tooling (Claude Code skills, preview config) - not part of the website
+.claude/
+
+# Original client logo uploads; the site uses the optimised copies in img/clients/
+img/work/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+node_modules/
